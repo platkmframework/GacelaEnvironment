@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='ISO-8859-1'  ?>
+<!DOCTYPE index
+  PUBLIC "-//Sun Microsystems Inc.//DTD JavaHelp Index Version 1.0//EN"
+         "http://java.sun.com/products/javahelp/index_1_0.dtd">
+<index version="1.0">
+        <indexitem text="Bienvenido a Gacela Environment"    target="GE_Welcome"/>
+        <indexitem text="Introducción"  target="GE_Intro"/>
+        <indexitem text="Sobre Gacela Environment"   target="GE_Intro_About"/>
+        <indexitem text="Sobre Gacela Environment"   target="GE_Intro_Why"/>
+        <indexitem text="Referencias Interfaz Usuario"   target="GE_References_User"/>
+        <indexitem text="Menu Principal"   target="GE_Reference_Menu_Main"/>
+        <indexitem text="Barra de Herramientas"   target="GE_Reference_ToolBar"/>
+        <indexitem text="Panel de Diagramas"   target="GE_Reference_Diagram_Editor"/>
+        <indexitem text="Vista del Proyecto"   target="GE_Reference_Explorer"/>
+        <indexitem text="Trabajando con Proyectos"   target="GE_Working_Project"/>
+        <indexitem text="Crear nuevo espacio de trabajo"   target="GE_Working_Project_New"/>
+        <indexitem text="Abrir y/o editar proyecto"   target="GE_Working_Project_Edit"/>
+        <indexitem text="Importar proyecto o modelo del proyecto"   target="GE_Working_Project_Import"/>
+        <indexitem text="Comparar dos proyectos"   target="GE_Working_Project_Compare"/>
+        <indexitem text="Sincronizar proyectos"   target="GE_Working_Project_Sincronize"/>
+        <indexitem text="Asociar Arquitectura a proyecto"   target="GE_Working_Project_Architecture"/>
+        <indexitem text="Gestionar proyecto"   target="GE_Working_Project_Options"/>
+        <indexitem text="Deshacer ultima acción"   target="GE_Working_Project_Undo"/>
+        <indexitem text="Cerrar proyecto"   target="GE_Working_Project_Close"/>
+        <indexitem text="Trabajando con Bases de Datos"   target="GE_Working_BD"/>
+        <indexitem text="Asociar Base de Datos al proyecto"   target="GE_Working_BD_Associate"/>
+        <indexitem text="Sincronizar Bases de Datos"   target="GE_Working_BD_Sincronize"/>
+        <indexitem text="Generar Script General"   target="GE_Working_BD_ScriptG"/>
+        <indexitem text="Generar Script Actualizacion"   target="GE_Working_BD_ScriptUpdate"/>
+        <indexitem text="Ingeniería Inversa"   target="GE_Working_BD_Inverse"/>
+        <indexitem text="Trabajando con Vista del Proyecto"   target=""/>
+        <indexitem text="Descripción General"   target="GE_Working_Explorer_General"/>
+        <indexitem text="Crear elemento o diagrama"   target="GE_Working_Explorer_Create"/>
+        <indexitem text="Cortando, copiando elementos"   target="GE_Working_Explorer_Cut_Copy"/>
+        <indexitem text="Arrastrar elemento seleccionado"   target="GE_Working_Explorer_Dragg"/>
+        <indexitem text="Abrir diagrama previamente creado"   target="GE_Working_Explorer_Open_Diagr"/>
+        <indexitem text="Borrando elemento"   target="GE_Working_Explorer_Delete"/>
+        <indexitem text="Renombrar elemento"   target="GE_Working_Explorer_Rename"/>
+        <indexitem text="Diagramas"   target="GE_Working_Diagram"/>
+        <indexitem text="Ventana Especificaciones Diagrama"   target="GE_Working_Diagram_Box"/>
+        <indexitem text="Diagrama de Clases"   target="GE_Working_Class_Diagrams"/>
+        <indexitem text="Descripcion General"   target="GE_Working_Class_Diagrams_Desc"/>
+        <indexitem text="Herramientas del Diagrama de Clases"   target="GE_Working_Class_Diagrams_Tool"/>
+        <indexitem text="Diagrama de Actividades"   target="GE_Working_Activity_Diagrams"/>
+        <indexitem text="Descripcion General"   target="GE_Working_Activity_Diagrams_Desc"/>
+        <indexitem text="Herramientas del Diagrama de Actividades"   target="GE_Working_Activity_Diagrams_Tool"/>
+        <indexitem text="Diagrama de Casos de Uso"   target="GE_Working_Case_Diagrams"/>
+        <indexitem text="Descripcion General"   target="GE_Working_Case_Diagrams_Desc"/>
+		<indexitem text="Herramientas del Diagrama de Casos de Uso"   target="GE_Working_Case_Diagrams_Tool"/>
+        <indexitem text="Diagrama de Estados"   target="GE_Working_State_Diagrams"/>
+        <indexitem text="Descripcion General"   target="GE_Working_State_Diagrams_Desc"/>
+        <indexitem text="Herramientas del Diagrama de Estados"   target="GE_Working_State_Diagrams_Tool"/>
+		<indexitem text="Diagrama de Colaboracion"   target="GE_Working_Collaboration_Diagrams"/>
+        <indexitem text="Descripcion General"   target="GE_Working_Collaboration_Diagrams_Desc"/>
+        <indexitem text="Herramientas del Diagrama de Colaboracion"   target="GE_Working_Collaboration_Diagrams_Tool"/>
+        <indexitem text="Elementos del Modelo"   target="GE_Model_Elements"/>
+        <indexitem text="Ventana Especificaciones Elemento"   target="GE_Model_Elements_Box"/>
+        <indexitem text="Pestañas de la Ventana de Especificaciones"   target="GE_Working_Model_Elements_Tabs"/>
+        <indexitem text="General"   target="GE_Working_Model_Elements_Tab_General"/>
+        <indexitem text="Atributos"   target="GE_Working_Model_Elements_Tab_Attributes"/>
+        <indexitem text="Operadores"   target="GE_Working_Model_Elements_Tab_Operators"/>
+        <indexitem text="Estereotipos"   target="GE_Working_Model_Elements_Tab_Stereotypes"/>
+        <indexitem text="Valores Etiquetados"   target="GE_Working_Model_Elements_Tab_Values"/>
+        <indexitem text="Parametros"   target="GE_Working_Model_Elements_Tab_Parameters"/>
+        <indexitem text="Relaciones"   target="GE_Working_Model_Elements_Tab_Relations"/>
+        <indexitem text="Transformar tamaño del elemento"   target="GE_Model_Elements_Resize"/>
+        <indexitem text="Seleccionar elemento de la Vista"   target="GE_Model_Elements_Select"/>
+        <indexitem text="Seleccionar varios elementos de la Vista"   target="GE_Model_Elements_MultiSelect"/>
+        <indexitem text="Copiar, Pegar elementos en el Diagrama"   target="GE_Model_Elements_ClipBoard"/>
+        <indexitem text="Borrar elemento del Diagrama"   target="GE_Model_Elements_Del"/>
+        <indexitem text="Clase"   target="GE_Model_Class"/>
+        <indexitem text="Descripcion General"   target="GE_Model_Class_Descrip"/>
+        <indexitem text="Gestionando clases"   target="GE_Model_Class_Manager"/>
+        <indexitem text="Asociando clases"   target="GE_Model_Class_Associate"/>
+        <indexitem text="Ventana de Especificacion de la Clase"   target="GE_Model_Class_Box"/>
+        <indexitem text="Atributos y Operadores"   target="GE_Model_Attributes"/>
+        <indexitem text="Crear nuevo atributo u operacion"   target="GE_Model_Attributes_New"/>
+        <indexitem text="Crear asociacion desde un atributo"   target="GE_Model_Attributes_Associate"/>
+        <indexitem text="Ventana de Especificacion del Atributo"   target="GE_Model_Attribute_Box"/>
+        <indexitem text="Ventana de Especificacion de la Operacion"   target="GE_Model_Operator_Box"/>
+        <indexitem text="Ventana de Especificacion de Parametros"   target="GE_Model_Parameter_Box"/>
+        <indexitem text="Paquete"   target="GE_Model_Pack"/>
+        <indexitem text="Descripcion General"   target="GE_Model_Pack_Descrip"/>
+        <indexitem text="Ventana de Especificacion del Paquete"   target="GE_Model_Pack_Box"/>
+        <indexitem text="Tutoriales"   target="GE_Tutorials"/>
+        <indexitem text="Creando nuevo proyecto"   target="GE_Tutorial_Create_Project"/>
+        <indexitem text="Asociar Arquitectura"   target="GE_Architecture_Project"/>
+        <indexitem text="(Manager) Gestionando Artefactos"   target="GE_Tutorial_Manager"/>
+        <indexitem text="Librerias"   target="GE_Manager_Library"/>
+        <indexitem text="Lenguajes de Programacion"   target="GE_Manager_Languages"/>
+        <indexitem text="Bases de Datos"   target="GE_Manager_BD"/>
+        <indexitem text="Extensiones"   target="GE_Manager_Extension"/>
+        <indexitem text="Arquitecturas"   target="GE_Manager_Architecture"/>
+        <indexitem text="Generando Código"   target="GE_Tutorial_Code_Generate"/>
+        <indexitem text="Generando a partir de todos los elementos"   target="GE_Tutorial_Code_Generate_All"/>
+        <indexitem text="Generando a partir de los elementos seleccionados"   target="GE_Tutorial_Code_Generate_Selected"/>
+        <indexitem text="Lenguajes de Programación"   target="GE_Architecture_Languages"/>		
+        <indexitem text="Extensiones"   target="GE_Architecture_Extension"/>		
+        <indexitem text="Librerías"   target="GE_Architecture_Library"/>		
+        <indexitem text="Propiedades"   target="GE_Architecture_Property"/>	
+        <indexitem text="Opciones"   target="GE_Architecture_Option"/>		
+        <indexitem text="Plantillas"   target="GE_Architecture_Template"/>
+        <indexitem text="Ejecutor"   target="GE_Architecture_Executor"/>	
+        <indexitem text="Motores"   target="GE_Architecture_Motores"/>
+        <indexitem text="Paquetes de Arquitectura"   target="GE_Architecture_General"/> 
+		<indexitem text="Valores Etiquetados"   target="GE_Architecture_Extension_Values"/> 
+	    <indexitem text="Estereotipos"   target="GE_Architecture_Extension_Stereotype"/> 
+		<indexitem text="Elementos"   target="GE_Architecture_Extension_Element"/> 
+		<indexitem text="Elementos del diagrama"   target="GE_Architecture_Extension_Element_Diagram"/> 		
+		<indexitem text="Detalles de propiedades"   target="GE_Working_Project_Options_Detail"/> 		
+		<indexitem text="Ventana de Especificación de Asociación"   target="GE_Working_Case_Diagrams_Windows_Asociation"/>
+		<indexitem text="Ventana de Especificación de Dependencia"   target="GE_Working_Case_Diagrams_Windows_Dependency"/>
+		<indexitem text="Ventana de Especificación de Inclusión"   target="GE_Working_Case_Diagrams_Windows_Include"/>
+		<indexitem text="Ventana de Especificación de Extender"   target="GE_Working_Case_Diagrams_Windows_Extending"/>
+		<indexitem text="Ventana de Especificación de Generalización"   target="GE_Working_Case_Diagrams_Windows_Generalization"/>
+		<indexitem text="Ventana de Especificación de Asociación"   target="GE_Working_Class_Diagrams_Windows_Asociation"/>
+		<indexitem text="Ventana de Especificación de Dependencia"   target="GE_Working_Class_Diagrams_Windows_Dependency"/>
+		<indexitem text="Ventana de Especificación de Agregación"   target="GE_Working_Class_Diagrams_Windows_Agregation"/>
+		<indexitem text="Ventana de Especificación de Composición"   target="GE_Working_Class_Diagrams_Windows_Composition"/>
+		<indexitem text="Ventana de Especificación de Abstracción"   target="GE_Working_Class_Diagrams_Windows_Abstraction"/>
+		<indexitem text="Ventana de Especificación de Generalización"   target="GE_Working_Class_Diagrams_Windows_Generalization"/>
+		<indexitem text="Ventanas de Especificación de Relaciones"   target="GE_Ventanas_de_Especificacion_Relaciones_Clases"/>
+		<indexitem text="Ventana de Especificación de Transición"   target="GE_Working_State_Diagrams_Windows_Transation"/>
+		<indexitem text="Ventana de Especificación de Transición"   target="GE_Working_Activity_Diagrams_Windows_Transation"/>
+		<indexitem text="Ventana de Especificación de Enlace"   target="GE_Working_Collaboration_Diagrams_Windows_link"/>
+	
+		
+</index>

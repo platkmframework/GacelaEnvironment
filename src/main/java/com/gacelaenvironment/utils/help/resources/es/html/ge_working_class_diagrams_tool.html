@@ -1,0 +1,272 @@
+﻿<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<!-- saved from url=(0029)http://www.helpandmanual.com/ -->
+<head>
+   <title>Diagramas &gt; Diagrama de Clases &gt; Herramientas del Diagrama de Clases</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="">
+   <meta name="description" content="Herramientas del Diagrama de Clases">
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   <link type="text/css" href="default.css" rel="stylesheet">
+   <link type="text/css" href="custom.css" rel="stylesheet">
+   <script type="text/javascript" src="nsh.js"></script>
+
+<script type="text/javascript">   
+// Toggle Toggler 
+
+var toggleCount=false;
+var switchState;
+
+function toggleToggles() {
+
+    if (!toggleCount) {
+     toggleCount = true;
+     HMToggleExpandAll(true);
+     switchState = true;
+     }
+   
+     else if (switchState) {
+        HMToggleExpandAll(false);
+        switchState = false;
+        }
+        
+     else  {
+        HMToggleExpandAll(true);
+        switchState = true;
+        } 
+    }
+</script>
+   
+<!-- non-scrolling headers for CHM and browser-based help, local styles-->
+<style TYPE="text/css" media="screen"> 
+   <!-- 
+   body {    
+      margin:0; 
+      padding:0; 
+      overflow: auto; 
+      background: #FFFFFF; 
+   } 
+   #idheader { 
+      width:100%; 
+      height:auto; 
+      padding: 0; 
+      margin: 0; 
+} 
+    #idheaderbg  {
+    background: #6F6F6F; 
+}
+
+   #callout-table, #overview-table {display:block; position:relative; top:0; left:0;}
+   #callout-icon {display:block; position:absolute; top:-11px; left:-11px;}
+   #callout-icon-flag {display:block; position:absolute; top:-11px; left:-8px;}
+   #callout-table a {text-decoration: none; color: blue;}
+   #callout-table a:visited {text-decoration: none; color: blue;}
+   #overview-table a {text-decoration: none; color: black;}
+   #overview-table a:visited {text-decoration: none; color: black;}
+   #callout-table a:hover, #overview-table a:hover {text-decoration: underline;}
+   -->
+   </style>
+   
+<style TYPE="text/css" MEDIA="print">
+<!--
+/* Hide navigation links and add space between header
+     and text in the printed version. Not valid for eBooks. */
+#idnav { display:none;	 }
+.topichead { padding: 5px 5px 20px 5px; }
+-->
+</style>   
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+<!-- Redirect browser to frame page if page is not in the content frame. -->
+<script type="text/javascript">
+<!--
+if (location.search.lastIndexOf("toc=0")<=0) {
+  if (parent.frames.length==0) { parent.location.href="index.html?ge_working_class_diagrams_tool.html"; }
+  else { parent.quicksync('a7.3.2'); }
+}
+//-->
+</script>
+<script type="text/javascript" src="highlight.js"></script></head>
+<body onload="highlight();">
+<div id="hmpopupDiv" style="visibility:hidden; position:absolute; z-index:1000; "></div>
+<!--ZOOMSTOP-->
+
+<div id="idheader">
+<div id="idheaderbg">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" 
+       style="margin: 0px; background: url(header_bg.jpg);">
+
+  <tr valign="bottom">
+    <td align="left" valign="bottom" class="topichead">
+   <p class="crumbs" id="idnav"><b>Navigation:</b>&nbsp;
+   
+   <a href="ge_working_diagram.html">Diagramas</a> &gt; <a href="ge_working_class_diagrams.html">Diagrama de Clases</a>&nbsp;&gt;</p>
+   <p class="p_Heading1"><span class="f_Heading1">Herramientas del Diagrama de Clases</span></p>
+
+    </td>
+    <td align="right" width="120" valign="middle" class="topichead" id="idnav">
+    
+     <a href="ge_working_class_diagrams_desc.html"
+        onmouseover="document.images.prev.src='btn_prev_h.gif'" 
+        onmouseout="document.images.prev.src='btn_prev_n.gif'"
+        ><img name=prev src="btn_prev_n.gif" border=0 alt="Previous page"
+        ></a><a href="ge_working_class_diagrams.html"
+        onmouseover="document.images.main.src='btn_home_h.gif'" 
+        onmouseout="document.images.main.src='btn_home_n.gif'"><img name=main src="btn_home_n.gif" border=0 alt="Return to chapter overview"
+        ></a><a href="ge_ventanas_de_especificacion_relaciones_clases.html"
+        onmouseover="document.images.next.src='btn_next_h.gif'" 
+        onmouseout="document.images.next.src='btn_next_n.gif'"><img name=next src="btn_next_n.gif" border=0 alt="Next page"
+        ></a>
+    </td>
+  </tr>
+  <tr><td colspan="2" style="height: 3px; background: url(header_bg_shadow.gif)"></td></tr>
+</table>
+</div>
+
+<!-- The following code displays Expand All/Collapse All links  below the header in topics containing toggles -->
+  
+
+</div>  
+
+
+
+<div id="idcontent"><div id="innerdiv"> 
+<!--ZOOMRESTART-->
+<p class="p_BodyText"><span class="f_BodyText">La barra de herramientas del diagrama de clases, se extiende de forma verical y se encuentra en la parte izquierda del panel de diagramas</span></p>
+<p class="p_BodyText"><span class="f_BodyText">La barra &nbsp;contiene botones de cada elemento del modelo.</span></p>
+<p style="line-height: 1.50;">&nbsp;</p>
+<p class="p_BodyTextHowTo"><span class="f_BodyTextHowTo">Todos los elementos del modelo incluidos en la barra de herramientas están listados en la siguiente tabla:</span></p>
+<div style="text-align: left; text-indent: 0px; line-height: 1.50; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 0px;"><table cellspacing="0" cellpadding="0" border="0" style="border: none; border-spacing:0px;">
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #ff6600;"><span style="font-weight: bold; color: #ffffff;">Botón</span></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #ff6600;"><span style="font-weight: bold; color: #ffffff;">Nombre del Botón</span></p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #ff6600;"><span style="font-weight: bold; color: #ffffff;">Función</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="puntero.png" width="24" height="24" border="0" alt="puntero"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Selección</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Se utiliza para seleccionar o anular la selección de un símbolo en el diagrama.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="entity.png" width="24" height="24" border="0" alt="entity"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Clase</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"> Descriptor de un conjunto de objetos con estructuras similares, comportamientos y relaciones.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="paquete.png" width="24" height="24" border="0" alt="paquete"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Paquete</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"> Contiene un grupo de clases y otros elementos del modelo.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="asociacion.png" width="24" height="24" border="0" alt="asociacion"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Associación</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"> Es la unión entre las clases y conexión entre los objetos de esas clases.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="dependencia.png" width="24" height="24" border="0" alt="dependencia"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Dependencia</p>
+<p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><span style="background-color: #d2e1e6;">&nbsp;</span></p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"> Relación semántica entre dos o más elementos del modelo. Tiene que ver con los elementos del modelo a sí mismos y no requiere de un conjunto de instancias de su significado.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="agregacion.png" width="24" height="24" border="0" alt="agregacion"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Agregación</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"> Es una asociación que representa una relación todo-parte.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="composicion.png" width="24" height="24" border="0" alt="composicion"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Composición</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"> Es una forma de agregación con la propiedad más fuerte.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="realizacion.png" width="24" height="24" border="0" alt="realizacion"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Realización</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"> Es una relación entre una interfaz y una clase que implementa.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="generalizacion.png" width="24" height="24" border="0" alt="generalizacion"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Generalización</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Una relación entre una o más elementos como una clase y una subclase.</p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="note.png" width="24" height="24" border="0" alt="note"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Nota</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p class="p_BodyText"><span class="f_BodyText">Contiene texto de información.</span></p>
+</td>
+</tr>
+<tr style="text-align:left;vertical-align:top;">
+<td valign="middle" width="28" style="width:28px;"><p style="text-align: center; line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;"><img src="linknote.png" width="24" height="24" border="0" alt="linkNote"></p>
+</td>
+<td valign="top" width="132" style="width:132px;"><p style="line-height: 1.50; border-color: #ffffff; border-style: solid; border-width: 1px; background: #d2e1e6;">Enlace de la nota</p>
+</td>
+<td valign="top" width="799" style="width:799px;"><p class="p_BodyText"><span class="f_BodyText">Estable un enlace de al nota a un elemento del diagrama.</span></p>
+</td>
+</tr>
+</table>
+</div>
+<p style="line-height: 1.50;">&nbsp;</p>
+<p class="p_SeeAlso"><span class="f_SeeAlso">Ver También:</span></p>
+<p style="margin: 0px 0px 0px 24px;"><a href="ge_reference_diagram_editor.html">Panel de Diagramas</a></p>
+<p style="margin: 0px 0px 0px 24px;"><a href="ge_model_class_descrip.html">Clase</a></p>
+<p style="margin: 0px 0px 0px 24px;"><a href="ge_model_pack_descrip.html">Paquete</a></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>  </p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>  </p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
+<!--ZOOMSTOP-->
+</div></div>
+<script type="text/javascript"> 
+<!-- 
+var lastSlashPos = document.URL.lastIndexOf("/") >
+document.URL.lastIndexOf("\\") ? document.URL.lastIndexOf("/") :
+document.URL.lastIndexOf("\\");
+if( document.URL.substring( lastSlashPos + 1, lastSlashPos + 4
+).toLowerCase() != "~hh" )
+{
+    nsrInit();
+}
+--> 
+</script> 
+</body>
+</html>

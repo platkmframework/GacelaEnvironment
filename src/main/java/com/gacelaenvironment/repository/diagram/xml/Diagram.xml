@@ -1,0 +1,464 @@
+<Diagram xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+    <Element>
+            <id>ModelPackage</id>
+            <name>ModelPackage</name>
+            <description>Package Element</description>
+    </Element>
+    <Element>
+            <id>ModelClass</id>
+            <name>ModelClass</name>
+            <description>Class Element</description>
+    </Element>
+    <Element>
+            <id>Attributes</id>
+            <name>Attributes</name>
+            <description>Attribute Element</description>
+    </Element>   
+    <Element>
+            <id>Operation</id>
+            <name>Operation</name>
+            <description>Operation Element</description>
+    </Element>   
+    <Element>
+            <id>Parameters</id>
+            <name>Parameters</name>
+            <description>Parameters Element</description>
+    </Element>         
+    <Element>
+            <id>ModelGeneralization</id>
+            <name>ModelGeneralization</name>
+            <description>Generalization Relation</description>
+    </Element>
+    <Element>
+            <id>ModelDependency</id>
+            <name>ModelDependency</name>
+            <description>Dependency Relation</description>
+    </Element>
+    <Element>
+            <id>ModelAbstraction</id>
+            <name>ModelAbstraction</name>
+            <description>Abstraction Relation</description>
+    </Element>
+    <Element>
+            <id>ModelAssociation</id>
+            <name>ModelAssociation</name>
+            <description>Association Relation</description>
+    </Element>
+    <Element>
+            <id>ModelActor</id>
+            <name>ModelActor</name>
+            <description>Actor Element</description>
+    </Element>
+    <Element>
+            <id>ModelUseCase</id>
+            <name>ModelUseCase</name>
+            <description>Use Case Element</description>
+    </Element>
+    <Element>
+            <id>ModelExtension</id>
+            <name>ModelExtension</name>
+            <description>Extension Relation</description>
+    </Element>
+    <Element>
+            <id>ModelInclusion</id>
+            <name>ModelInclusion</name>
+            <description>Inclusion Relation</description>
+    </Element>
+    <Element>
+            <id>ModelActivity</id>
+            <name>ModelActivity</name>
+            <description>Activity Element</description>
+    </Element>
+    <Element>
+            <id>ModelCollaboration</id>
+            <name>ModelCollaboration</name>
+            <description>Collaboration Element</description>
+    </Element>
+    <Element>
+            <id>ModelCollaborationLink</id>
+            <name>ModelCollaborationLink</name>
+            <description>Collaboration Link Relation</description>
+    </Element>
+    <Element>
+            <id>ModelInitState</id>
+            <name>ModelInitState</name>
+            <description>Init State Element</description>
+    </Element>
+    <Element>
+            <id>ModelEndState</id>
+            <name>ModelEndState</name>
+            <description>End State Element</description>
+    </Element>
+    <Element>
+            <id>ModelState</id>
+            <name>ModelState</name>
+            <description>State Element</description>
+    </Element>
+    <Element>
+            <id>ModelHistoricState</id>
+            <name>ModelHistoricState</name>
+            <description>Historic State Element</description>
+    </Element>
+    <Element>
+            <id>ModelSynchronizationState</id>
+            <name>ModelSynchronizationState</name>
+            <description>Synchronization State Element</description>
+    </Element>
+    <Element>
+            <id>ModelUnionState</id>
+            <name>ModelUnionState</name>
+            <description>Union State Element</description>
+    </Element>
+    <Element>
+            <id>ModelSendEvent</id>
+            <name>ModelSendEvent</name>
+            <description>Send Event Element</description>
+    </Element>
+    <Element>
+            <id>ModelReceptionEvent</id>
+            <name>ModelReceptionEvent</name>
+            <description>Reception Event Element</description>
+    </Element>
+    <Element>
+            <id>ModelDestinaitionPoint</id>
+            <name>ModelDestinaitionPoint</name>
+            <description>Destination Point Element</description>
+    </Element>
+    <Element>
+            <id>ModelSequence</id>
+            <name>ModelSequence</name>
+            <description>Sequence Element</description>
+    </Element>
+    <Element>
+            <id>ModelSequenceMsg</id>
+            <name>ModelSequenceMsg</name>
+            <description>Sequence Message Element</description>
+    </Element>
+    <Element>
+            <id>ModelTransaction</id>
+            <name>ModelTransaction</name>
+            <description>Transaction Relation</description>
+    </Element>
+    <Element>
+            <id>ModelObject</id>
+            <name>ModelObject</name>
+            <description>Object Element</description>
+    </Element>
+    <Element>
+            <id>ModelSistem</id>
+            <name>ModelSistem</name>
+            <description>System Element</description>
+    </Element>
+    <Element>
+            <id>ClassDiagramPanel</id>
+            <name>ClassDiagramPanel</name>
+            <description>Class Diagram</description>
+    </Element>
+    <Element>
+            <id>ActivityDiagramPanel</id>
+            <name>ActivityDiagramPanel</name>
+            <description>Activity Diagram</description>
+    </Element>
+    <Element>
+            <id>UseCaseDiagramPanel</id>
+            <name>UseCaseDiagramPanel</name>
+            <description>Use Case Diagram</description>
+    </Element>
+    <Element>
+            <id>CollaborationDiagramPanel</id>
+            <name>CollaborationDiagramPanel</name>
+            <description>Collaboration Diagram</description>
+    </Element>
+    <Element>
+            <id>StateDiagramPanel</id>
+            <name>StateDiagramPanel</name>
+            <description>Sate Diagram</description>
+    </Element>
+    <Element>
+            <id>SequenceDiagramPanel</id>
+            <name>SequenceDiagramPanel</name>
+            <description>Sequence Diagram</description>
+    </Element>
+    <Element>
+            <id>InitEndPart</id>
+            <name>InitEndPart</name>
+            <description>Association Init Part Element</description>
+    </Element>
+    <Element>
+            <id>FinalEndPart</id>
+            <name>FinalEndPart</name>
+            <description>Association End Part Element</description>
+    </Element>
+    <Element>
+            <id>DbTable</id>
+            <name>DbTable</name>
+            <description>Table</description>
+    </Element> 
+    <Element>
+            <id>DbField</id>
+            <name>DbField</name>
+            <description>Table Field</description>
+    </Element>  
+    <Element>
+            <id>DataBaseDiagramPanel</id>
+            <name>DataBaseDiagramPanel</name>
+            <description>Data Base Diagram</description>
+    </Element> 
+    <Element>
+            <id>DbRelation</id>
+            <name>DbRelation</name>
+            <description>Table Relation</description>
+    </Element>                                   
+    <Element>
+            <id>PageComponent</id>
+            <name>PageComponent</name>
+            <description>Page Component</description> 
+            <permissionAction>view</permissionAction> 
+    </Element> 
+    <Element>
+            <id>ButtonComponent</id>
+            <name>ButtonComponent</name>
+            <description>Button Component</description>
+            <permissionAction>execute</permissionAction>
+            <permissionAction>view</permissionAction> 
+    </Element>     
+    <Element>
+            <id>MenuBarComponent</id>
+            <name>MenuBarComponent</name>
+            <description>MenuBar Component</description> 
+            <permissionAction>view</permissionAction> 
+    </Element> 
+    <Element>
+            <id>MenuComponent</id>
+            <name>MenuComponent</name>
+            <description>Menu Component</description>
+            <permissionAction>view</permissionAction>             
+            <permissionAction>execute</permissionAction>
+    </Element>    
+    <Element>
+            <id>InputComponent</id>
+            <name>InputComponent</name>
+            <description>Input Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element>  
+    <Element>
+            <id>LabelComponent</id>
+            <name>LabelComponent</name>
+            <description>Label Component</description> 
+            <permissionAction>view</permissionAction>             
+    </Element> 
+    <Element>
+            <id>ContainerComponent</id>
+            <name>ContainerComponent</name>
+            <description>Container Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element> 
+    <Element>
+            <id>TableComponent</id>
+            <name>TableComponent</name>
+            <description>Table Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element> 
+    <Element>
+            <id>CheckBoxComponent</id>
+            <name>CheckBoxComponent</name>
+            <description>CheckBox Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element>  
+    <Element>
+            <id>ComboBoxComponent</id>
+            <name>ComboBoxComponent</name>
+            <description>ComboBox Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element>  
+    <Element>
+            <id>ListComponent</id>
+            <name>ListComponent</name>
+            <description>List Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element>  
+    <Element>
+            <id>RadioButtonComponent</id>
+            <name>RadioButtonComponent</name>
+            <description>RadioButton Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>  
+    </Element>  
+    <Element>
+            <id>TabComponent</id>
+            <name>TabComponent</name>
+            <description>Tab Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>              
+    </Element>  
+    <Element>
+            <id>TextAreaComponent</id>
+            <name>TextAreaComponent</name>
+            <description>TextArea Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>              
+    </Element>  
+    <Element>
+            <id>ImageComponent</id>
+            <name>ImageComponent</name>
+            <description>Image Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>              
+    </Element>  
+    <Element>
+            <id>ListSelectionComponent</id>
+            <name>ListSelectionComponent</name>
+            <description>ListSelection Component</description>
+            <permissionAction>change</permissionAction>
+            <permissionAction>view</permissionAction>               
+    </Element>  
+    <Element>
+            <id>UserTask</id>
+            <name>UserTask</name>
+            <description>User Task</description>
+            <permissionAction>execute</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element>  
+    <Element>
+            <id>HandTask</id>
+            <name>HandTask</name>
+            <description>Hand Task</description>
+            <permissionAction>execute</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element>  
+    <Element>
+            <id>ReciveTask</id>
+            <name>ReciveTask</name>
+            <description>Recive Task</description>
+            <permissionAction>execute</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element>  
+    <Element>
+            <id>SendTask</id>
+            <name>SendTask</name>
+            <description>Send Task</description>
+            <permissionAction>execute</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element>
+    <Element>
+            <id>ServiceTask</id>
+            <name>ServiceTask</name>
+            <description>Service Task</description>
+            <permissionAction>execute</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element> 
+    <Element>
+            <id>ScriptTask</id>
+            <name>ScriptTask</name>
+            <description>Script Task</description>
+            <permissionAction>execute</permissionAction>
+            <permissionAction>view</permissionAction>             
+    </Element> 
+    <Element>
+            <id>StartEvent</id>
+            <name>StartEvent</name>
+            <description>Start Event</description>
+            <permissionAction>execute</permissionAction>             
+    </Element> 
+    <Element>
+            <id>IntermediateEvent</id>
+            <name>IntermediateEvent</name>
+            <description>Intermediate Event</description>
+            <permissionAction>execute</permissionAction>              
+    </Element> 
+    <Element>
+            <id>EndEvent</id>
+            <name>EndEvent</name>
+            <description>End Event</description>
+            <permissionAction>execute</permissionAction>            
+    </Element> 
+    <Element>
+            <id>GatewayExclusive</id>
+            <name>GatewayExclusive</name>
+            <description>Gateway Exclusive</description>
+            <permissionAction>execute</permissionAction>           
+    </Element> 
+    <Element>
+            <id>GatewayParallel</id>
+            <name>GatewayParallel</name>
+            <description>Gateway Parallel</description>
+            <permissionAction>execute</permissionAction>  
+    </Element> 
+    <Element>
+            <id>GatewayInclusive</id>
+            <name>GatewayInclusive</name>
+            <description>Gateway Inclusive</description>
+            <permissionAction>execute</permissionAction> 
+    </Element> 
+    <Element>
+            <id>GatewayComplex</id>
+            <name>GatewayComplex</name>
+            <description>Gateway Complex</description>
+            <permissionAction>execute</permissionAction> 
+    </Element> 
+    <Element>
+            <id>GatewayEvent</id>
+            <name>GatewayEvent</name>
+            <description>Gateway Event</description>
+            <permissionAction>execute</permissionAction> 
+    </Element> 
+    <Element>
+            <id>Lane</id>
+            <name>Lane</name>
+            <description>Lane</description>
+    </Element> 
+    <Element>
+            <id>Fase</id>
+            <name>Fase</name>
+            <description>Fase</description>
+    </Element> 
+    <Element>
+            <id>SubProcessDefinition</id>
+            <name>SubProcessDefinition</name>
+            <description>SubProcess Definition</description>
+            <permissionAction>execute</permissionAction> 
+            <permissionAction>view</permissionAction> 
+    </Element> 
+    <Element>
+            <id>ProcessTransaction</id>
+            <name>ProcessTransaction</name>
+            <description>Process Transaction</description>
+            <permissionAction>execute</permissionAction>  
+    </Element> 
+    <Element>
+            <id>ModelDepartment</id>
+            <name>ModelDepartment</name>
+            <description>Model Department</description>
+    </Element> 
+    <Element>
+            <id>ModelRol</id>
+            <name>ModelRol</name>
+            <description>Model Rol</description>
+    </Element>
+    <Element>
+            <id>ModelVisualEntity</id>
+            <name>ModelVisualEntity</name>
+            <description>Visual Representation Entity</description>
+    </Element> 
+    <Element>
+            <id>ModelVisualContainer</id>
+            <name>ModelVisualContainer</name>
+            <description>Visual Representation Container</description>
+    </Element> 
+    <Element>
+            <id>PageLayout</id>
+            <name>PageLayout</name>
+            <description>Page Layout</description>
+    </Element>                                                                                                                                                                      
+    <Element>
+            <id>BpmDiagramPanel</id>
+            <name>BpmDiagramPanel</name>
+            <description>Bpm Diagram Panel</description>
+    </Element>                                                                                                                                                                      
+</Diagram>
